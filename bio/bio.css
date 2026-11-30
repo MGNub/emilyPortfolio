@@ -13,10 +13,10 @@
 } */
 
 main h1 {
-    padding: 8.33vw 0 0 7vw;
+    padding: 4vw 0 4vw 2vw;
     font-family: "Intel One Mono", monospace;
     font-weight: 600;
-    font-size: 6vw;
+    font-size: 4.5vw;
     color: var(--white);
 }
 
@@ -33,23 +33,32 @@ img {
 .bio img {
     position: relative;
     top: -2vh;
-    width: 36vw;
+    width: 25vw;
     box-shadow: none;
-    margin-left: -16vw;
+    margin-left: 5vw;
     z-index: 1;
 }
 
 .bio article {
-    height: 39vw;
-    width: 39vw;
-    padding: 10%;
-    background: url("../assets/textBG/infoBox1.png");
-    background-size: 100% 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    text-align: center;
-    margin-right: -15vw;
+    gap: 1vw;
+    margin-top: -5vw;
+}
+
+.bio article p:nth-child(1) {
+    color: var(--white);
+    font-size: 3vw;
+}
+
+.bio article p:nth-child(2) {
+    background: url("../assets/textBG/blankPaper.png");
+    height: 13vw;
+    width: 65vw;
+    background-size: 100% 100%;
+    padding: 5%;
+    margin-left: -3.2vw;
 }
 
 .bio2 img {
