@@ -34,10 +34,12 @@ main p {
 
 main section:nth-child(1) article p{
     background: url("./assets/textBG/linedPaper1.png");
+    background-size: 100% 100%;
     color: var(--black);
     height: 70vh;
     width: 60vw;
-    padding: 7vw 0 0 9vw;
+    padding: 7vw 0vw 0 9vw;
+    margin-left: 4vw;
     font-size: 4vw;
 }
 
