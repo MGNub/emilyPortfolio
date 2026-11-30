@@ -32,6 +32,15 @@ main p {
     font-size: 3vw;
 }
 
+main section:nth-child(1) article p{
+    background: url("./assets/textBG/linedPaper1.png");
+    color: var(--black);
+    height: 70vh;
+    width: 60vw;
+    padding: 7vw 0 0 9vw;
+    font-size: 4vw;
+}
+
 .grid-container {
     gap: 50px;
     width: 100vw;
